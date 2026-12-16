@@ -301,7 +301,7 @@
 .membership__steps {
   list-style-type: none;
   padding: 0;
-  margin: 100px auto;
+  margin: 100px auto 0;
   display: flex;
   justify-content: space-evenly;
   max-width: 1080px;
@@ -346,24 +346,16 @@
 }
 
 .footer__column_content_hours {
-  flex-direction: column;
   margin-left: auto;
-  margin-top: 0;
-  max-height: 80px;
 }
 
 .footer__column_content_social {
-  flex-direction: column;
   margin-left: 80px;
-  margin-top: 0;
-  max-height: 80px;
 }
 
 .footer__logo {
   max-width: 58px;
   max-height: 80px;
-  margin-right: auto;
-  margin-top: 0;
 }
 
 .footer__column-heading {
